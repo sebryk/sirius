@@ -1,0 +1,32 @@
+.wrapper {
+   position: relative;
+   width: 100%;
+}
+
+.row {
+   display: flex;
+   align-items: center;
+   gap: 12px;
+   overflow: hidden;
+   white-space: nowrap;
+}
+
+.row_hidden {
+   visibility: hidden;
+}
+
+.computation {
+   position: absolute;
+   top: 0;
+   left: 0;
+   display: flex;
+   gap: 12px;
+   visibility: hidden;
+   pointer-events: none;
+   white-space: nowrap;
+}
+
+.computation_more_chip {
+   min-width: 48px;
+   padding-inline: 14px;
+}

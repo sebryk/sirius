@@ -1,0 +1,12 @@
+body {
+   margin: 0;
+   min-height: 100dvh;
+   background: #ffffff;
+   color: #4f4f4f;
+   font-family: Inter, sans-serif;
+   box-sizing: border-box;
+}
+
+button {
+   font: inherit;
+}
